@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Flow Tracker | Smart, Analytical Expense Management</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0d1117; }
+        .hero-gradient {
+            background-image: radial-gradient(at 0% 0%, #1e293b 0%, transparent 50%),
+                              radial-gradient(at 100% 100%, #4f46e5 0%, transparent 50%);
+        }
+        .text-gradient {
+            background-image: linear-gradient(90deg, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .feature-card {
+            backdrop-filter: blur(10px);
+            background-color: rgba(30, 41, 59, 0.7);
+        }
+    </style>
+</head>
+<body class="text-gray-100">
+
+    <!-- Header / Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-sm shadow-lg border-b border-gray-800">
+        <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+            <a href="#" class="flex items-center space-x-2 text-2xl font-extrabold text-indigo-400">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m4 2h7a2 2 0 002-2v-5a2 2 0 00-2-2H9a2 2 0 00-2 2v5a2 2 0 002 2zm8-12h.01"></path></svg>
+                <span>FlowTracker</span>
+            </a>
+            <div class="space-x-4">
+                <a href="#features" class="text-gray-300 hover:text-indigo-400 transition">Features</a>
+                <a href="#" class="px-4 py-2 bg-indigo-600 text-white font-semibold rounded-lg shadow-lg hover:bg-indigo-700 transition transform hover:scale-105">
+                    Log In
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-24 pb-32 text-center overflow-hidden relative">
+        <div class="max-w-5xl mx-auto px-4 relative z-10">
+            <h1 class="text-7xl md:text-8xl font-extrabold leading-tight mb-6">
+                Master Your Finances with <span class="text-gradient">True Clarity</span>
+            </h1>
+            <p class="text-xl text-gray-400 mb-10 max-w-3xl mx-auto">
+                FlowTracker isn't just an expense app; it's a **powerful financial platform**. Go beyond simple tracking with advanced analytics, real-time budgeting, and secure data persistence.
+            </p>
+            <div class="space-x-4">
+                <a href="#" class="px-8 py-3 bg-indigo-600 text-white text-lg font-bold rounded-xl shadow-2xl hover:bg-indigo-700 transition transform hover:translate-y-[-2px] inline-flex items-center">
+                    Get Started Now
+                </a>
+                <a href="#features" class="px-8 py-3 bg-gray-700 text-gray-200 text-lg font-bold rounded-xl shadow-lg hover:bg-gray-600 transition inline-flex items-center">
+                    See Features
+                </a>
+            </div>
+        </div>
+        <!-- Abstract Decoration -->
+        <div class="absolute inset-0 z-0 opacity-10">
+            <div class="w-96 h-96 bg-indigo-500 rounded-full blur-[100px] absolute top-[-50px] left-[-50px]"></div>
+            <div class="w-96 h-96 bg-purple-500 rounded-full blur-[100px] absolute bottom-[-50px] right-[-50px]"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-[#111827] border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-5xl font-extrabold text-center mb-4">The Power of FlowTracker</h2>
+            <p class="text-xl text-gray-400 text-center mb-16">
+                Your next-generation finance tool is built on security, speed, and intelligence.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Feature 1: Advanced Analytics -->
+                <div class="feature-card p-6 rounded-2xl border border-indigo-700/50 shadow-2xl hover:border-indigo-500 transition-all duration-300 transform hover:scale-[1.02]">
+                    <div class="text-indigo-400 mb-4">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l2-2 2 2 2-2 3 3M18 10h.01M5 15h.01M3 21h18a2 2 0 002-2V8a2 2 0 00-2-2H3a2 2 0 00-2 2v11a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-3 text-gradient">Advanced Analytics</h3>
+                    <p class="text-gray-300">
+                        Stop guessing. Get **instant clarity** with deep data visualization. Track income vs. expense trends, see top spending categories, and gain predictive insights in real-time.
+                    </p>
+                    <ul class="text-sm text-gray-400 mt-4 space-y-2">
+                        <li>— Real-time Cash Flow Metrics</li>
+                        <li>— Budget vs. Actual Visualization</li>
+                        <li>— Instant Pop-up Value Updates</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 2: Smart Budgeting & Goals -->
+                <div class="feature-card p-6 rounded-2xl border border-indigo-700/50 shadow-2xl hover:border-indigo-500 transition-all duration-300 transform hover:scale-[1.02]">
+                    <div class="text-indigo-400 mb-4">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8h.01M12 18v4m-4-2h8m-8-2.5h8m-10 0v-4"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-3 text-gradient">Intelligent Control</h3>
+                    <p class="text-gray-300">
+                        Set, monitor, and achieve your financial targets. Our **smart category filtering** ensures you never mix expense and income categories, speeding up data entry.
+                    </p>
+                    <ul class="text-sm text-gray-400 mt-4 space-y-2">
+                        <li>— Dynamic Category Filtering (Income/Expense)</li>
+                        <li>— Custom Monthly Budget Setting</li>
+                        <li>— Multi-stage Goal Tracking</li>
+                    </ul>
+                </div>
+
+                <!-- Feature 3: Security & Architecture -->
+                <div class="feature-card p-6 rounded-2xl border border-indigo-700/50 shadow-2xl hover:border-indigo-500 transition-all duration-300 transform hover:scale-[1.02]">
+                    <div class="text-indigo-400 mb-4">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 3.866-3.582 7-8 7s-8-3.134-8-7 3.582-7 8-7 8 3.134 8 7z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11V3"></path></svg>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-3 text-gradient">Secure Flow & Speed</h3>
+                    <p class="text-gray-300">
+                        Built on a robust architecture for guaranteed security and performance. Data is protected using **Firebase Firestore** and is ready for future **Admin Access** expansion.
+                    </p>
+                    <ul class="text-sm text-gray-400 mt-4 space-y-2">
+                        <li>— Real-Time Firestore Synchronization</li>
+                        <li>— Role-Based Admin Access (ready)</li>
+                        <li>— Secure User Authentication</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-[#0d1117]">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-5xl font-extrabold mb-4">Ready to Gain Financial Control?</h2>
+            <p class="text-xl text-gray-400 mb-10">
+                Stop using spreadsheets. Start tracking with precision. Click below to sign in and begin your journey.
+            </p>
+             <a href="#" class="px-12 py-4 bg-indigo-600 text-white text-xl font-bold rounded-xl shadow-2xl hover:bg-indigo-700 transition transform hover:scale-105 inline-flex items-center">
+                Access FlowTracker
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 p-8">
+        <div class="max-w-7xl mx-auto text-center text-sm text-gray-500">
+            &copy; 2025 FlowTracker. All rights reserved. Built for advanced expense management.
+        </div>
+    </footer>
+</body>
+</html>
